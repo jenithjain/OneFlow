@@ -1,0 +1,9 @@
+# 1. Start database
+gcloud sql instances patch my-next-js-project --activation-policy=ALWAYS
+
+# 2. Push code to GitHub (triggers auto-deploy)
+git add .
+git commit -m "Restart"
+git push origin main
+
+# Wait 15 minutes - your app will be live again!
